@@ -6,10 +6,10 @@
  * A new version waits until every window of the old one is closed, so an open window keeps its own files.
  * Until then both versions are stored, and the newest whole one is what opens without a network.
  */
-const VERSION = '521d486c0724';
-const FILES = ["./","./apple-touch-icon.png","./assets/heebo-hebrew-400-normal-CVTJgQVK.woff2","./assets/heebo-hebrew-500-normal-TEhwuRN-.woff2","./assets/heebo-hebrew-700-normal-BmueYKsA.woff2","./assets/heebo-latin-400-normal-BGyEuwIV.woff2","./assets/heebo-latin-500-normal-CRntKADR.woff2","./assets/heebo-latin-700-normal-PoyjiH5f.woff2","./assets/heebo-latin-ext-400-normal-DRmJUxQB.woff2","./assets/heebo-latin-ext-500-normal-i0ou_jpq.woff2","./assets/heebo-latin-ext-700-normal-qhovM35d.woff2","./assets/heebo-math-400-normal-B7IFZoQI.woff2","./assets/heebo-math-500-normal-DRhwLwt2.woff2","./assets/heebo-math-700-normal-CPsTiLVd.woff2","./assets/heebo-symbols-400-normal-DYSXrd5A.woff2","./assets/heebo-symbols-500-normal-DH-fW6iB.woff2","./assets/heebo-symbols-700-normal-DjMVWKhZ.woff2","./assets/index-Da0fxnC-.css","./assets/index-DdRFoQU2.js","./assets/pdf-CaER-L9V.js","./assets/pdf.worker.min-EipBoiTd.js","./assets/pdf.worker.min-yatZIOMy.mjs","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
+const VERSION = '5c1c66fdca21';
+const FILES = ["./","./apple-touch-icon.png","./assets/heebo-hebrew-400-normal-CVTJgQVK.woff2","./assets/heebo-hebrew-500-normal-TEhwuRN-.woff2","./assets/heebo-hebrew-700-normal-BmueYKsA.woff2","./assets/heebo-latin-400-normal-BGyEuwIV.woff2","./assets/heebo-latin-500-normal-CRntKADR.woff2","./assets/heebo-latin-700-normal-PoyjiH5f.woff2","./assets/heebo-latin-ext-400-normal-DRmJUxQB.woff2","./assets/heebo-latin-ext-500-normal-i0ou_jpq.woff2","./assets/heebo-latin-ext-700-normal-qhovM35d.woff2","./assets/heebo-math-400-normal-B7IFZoQI.woff2","./assets/heebo-math-500-normal-DRhwLwt2.woff2","./assets/heebo-math-700-normal-CPsTiLVd.woff2","./assets/heebo-symbols-400-normal-DYSXrd5A.woff2","./assets/heebo-symbols-500-normal-DH-fW6iB.woff2","./assets/heebo-symbols-700-normal-DjMVWKhZ.woff2","./assets/index-Bi--JxgM.css","./assets/index-CicYg4Or.js","./assets/pdf-Bmsj5uuC.js","./assets/pdf.worker.min-EipBoiTd.js","./assets/pdf.worker.min-yatZIOMy.mjs","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
 /** the script the page of this version loads: a page that does not name it is an older or newer one */
-const MAIN = 'assets/index-DdRFoQU2.js';
+const MAIN = 'assets/index-CicYg4Or.js';
 const PREFIX = 'planner-';
 const CACHE = PREFIX + VERSION;
 const PAGE = './';
